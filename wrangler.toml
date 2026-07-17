@@ -1,0 +1,11 @@
+name = "plato-room-directory"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+# KV namespace for room registry
+[[kv_namespaces]]
+id = "d8849c3eb9ac4f4d8beb46f279d162f8"
+binding = "ROOMS"
+
+[observability]
+enabled = true
